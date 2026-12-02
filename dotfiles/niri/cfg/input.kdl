@@ -4,7 +4,7 @@
 input {
     keyboard {
         xkb {
-            layout "us,br" // USBR keyboard layout
+            layout "br,us" // USBR keyboard layout
             options "grp:alt_shift_toggle"
         }
         numlock // Enable numlock on startup
